@@ -39,9 +39,6 @@ export function RegisterModal() {
       const user = await registerUser({ email, password })
 
       if (user) {
-        const currentUser = await getCurrentUser()
-        currentUser && setUser(currentUser)
-
         closeModal("signup")
         toast.success("You have successfully signed up! You can now log in.")
         return

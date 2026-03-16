@@ -1,6 +1,6 @@
 export function GithubBadge() {
   return (
-    <a href="https://git.new/commerce" className="github-corner hidden 2xl:block" aria-label="View source on GitHub">
+    <a href="https://github.com/Blazity/enterprise-commerce" className="github-corner hidden 2xl:block" aria-label="View source on GitHub">
       <svg
         width={80}
         height={80}
